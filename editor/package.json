@@ -1,0 +1,28 @@
+{
+  "name": "blyx-quorum-overlap",
+  "displayName": "Quorum Overlap for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Calculate the minimum overlap between two successful quorum sets in a universe of distinct nodes.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/quorum_overlap.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-quorum-overlap.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

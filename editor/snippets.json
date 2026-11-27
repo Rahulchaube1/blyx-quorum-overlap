@@ -1,0 +1,12 @@
+{
+  "quorum_overlap": {
+    "prefix": "quorum_overlap",
+    "body": "quorum_overlap(${1:nodes}, ${2:readers}, ${3:writers})",
+    "description": "Quorum Overlap \u00b7 Calculate the minimum overlap between two successful quorum sets in a universe of distinct nodes."
+  },
+  "Import quorum_overlap": {
+    "prefix": "use_quorum_overlap",
+    "body": "use vendor::quorum_overlap::quorum_overlap;",
+    "description": "Import the installed Quorum Overlap module"
+  }
+}
